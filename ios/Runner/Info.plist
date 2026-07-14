@@ -4,6 +4,10 @@
 <dict>
 	<key>CADisableMinimumFrameDurationOnPhone</key>
 	<true/>
+	<key>NSCameraUsageDescription</key>
+	<string>Izinkan akses kamera untuk mengambil foto mobil</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Izinkan akses galeri untuk memilih foto mobil</string>
 	<key>CFBundleDevelopmentRegion</key>
 	<string>$(DEVELOPMENT_LANGUAGE)</string>
 	<key>CFBundleDisplayName</key>

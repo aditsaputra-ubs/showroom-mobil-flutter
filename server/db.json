@@ -1,0 +1,58 @@
+{
+  "cars": [
+    {
+      "id": "1",
+      "nama": "AVANZA VELOZ",
+      "harga": "RP.168.000.000",
+      "deskripsi": "mobil MPV keluarga yang tangguh dan irit bahan bakar,Mesin 1.5L,Transmisi Matic,RWD",
+      "gambarUrl": "https://upload.wikimedia.org/wikipedia/commons/7/73/2020_Toyota_Avanza_1.5_Veloz_%28front%29%2C_West_Surabaya_03.jpg",
+      "imagePath": null,
+      "videoPath": null
+    },
+    {
+      "id": "2",
+      "nama": "CHERY TIGGO 8",
+      "harga": "RP.320.000.000",
+      "deskripsi": "SUV premium 7 penumpang yang memadukan kabin luas,Mesin: 1.6L,Transmisi: Otomatis 7 (7 Percepatan DCT),RWD",
+      "gambarUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQU3mq1eI5s8VKZWg8_xNWeX62Uko8788eh8w&s",
+      "imagePath": null,
+      "videoPath": null
+    },
+    {
+      "id": "3",
+      "nama": "TOYOTA KIJANG INNOVA REBORN",
+      "harga": "RP.400.000.000",
+      "deskripsi": "MPV keluarga yang sangat populer di Indonesia, dikenal karena ketangguhan mesinnya, kenyamanan kabin, serta nilai jual kembali yang stabil. Mobil ini memiliki kapasitas 7 penumpang, dilengkapi fitur modern, Mesin Bensin ((1.998) cc Dual VVT-i) dan Mesin Diesel ((2.393) cc)GD-FTV VNT Intercooler",
+      "gambarUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfRj_pW59HS2PQOu5MV_WS5oyK8rjN_gF2GA&s",
+      "imagePath": null,
+      "videoPath": null
+    },
+    {
+      "id": "4",
+      "nama": "Toyota Camry",
+      "harga": "RP.450.000.000",
+      "deskripsi": "sedan kelas menengah atas yang diproduksi oleh Toyota dengan desain yang mewah, terkenal sebagai standar kenyamanan premium, mobil ini menawarkan kombinasi performa mesin yang tangguh, kabin yang sangat senyap,Mesin Hybrid tenaga 2.7 CC",
+      "gambarUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWRSfUoLJV0tNfRChwGYAjcVDcTOhgiAoPnw&s",
+      "imagePath": null,
+      "videoPath": null
+    },
+    {
+      "id": "5",
+      "nama": "Toyota Fortuner",
+      "harga": "RP.195.000.000",
+      "deskripsi": "SUV (Sport Utility Vehicle) kelas menengah yang sangat populer karena bermesin Diesel 2.8 CC dan memadukan ketangguhan melibas berbagai medan dengan kenyamanan dan kemewahan untuk penggunaan sehari-hari",
+      "gambarUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRF8Zun4bXJdXaNnXQsFJU2pCV-erMR4SNuyg&s",
+      "imagePath": null,
+      "videoPath": null
+    }
+  ],
+  "customers": [
+    {
+      "nama": "adit",
+      "email": "adit@gmail.com",
+      "alamat": "kota bekasi",
+      "password": "123",
+      "id": "ioShGGidb1A"
+    }
+  ]
+}
